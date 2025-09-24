@@ -1,0 +1,37 @@
+{
+  "mission": "[1 sentence — concise, purpose-driven]",
+  "about": "[Short paragraph — founding, who they serve, where, funding, etc.]",
+  "problem": "[Brief description of the problem; include 2–3 stats or emotional points]",
+  "impact": [
+    "Stat or milestone 1",
+    "Stat or milestone 2",
+    "Testimonial or success quote (if available)"
+  ],
+  "programs": [
+    "Program name: brief description",
+    "Program name: brief description"
+  ],
+  "fundingNeeds": [
+    {
+      "title": "Opportunity name",
+      "amount": "$500K–$2MM",
+      "impact": "What this funding would unlock"
+    }
+  ],
+  "contact": {
+    "website": "",
+    "email": "",
+    "phone": "",
+    "social": {
+      "facebook": "",
+      "twitter": "",
+      "linkedin": ""
+    },
+    "address": ""
+  },
+  "branding": {
+    "logoUrl": "",
+    "colors": ["#6023AE", "#10A6E6"],
+    "fonts": ["Euclid Flex B"]
+  }
+}
